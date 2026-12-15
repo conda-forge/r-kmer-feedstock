@@ -3,7 +3,7 @@
 
 package:
   name: r-kmer
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 46ab9eca9ea2f58bfbae6e230279a191a67322494932a8477af822208ea0ac79
 
 build:
-  number: 0
+  number: 1
   rpaths:
     - lib/R/lib/
     - lib/
